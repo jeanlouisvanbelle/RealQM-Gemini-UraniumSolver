@@ -1,0 +1,4 @@
+=== SUNDANCE HEAVY TELEMETRY EXPORT ===
+Target Nucleus: 238-U multi-core network
+Optimized Spectral Graph Radius: 176.095308
+Optimized Fiedler Value       : 0.013921
